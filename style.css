@@ -1,0 +1,53 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(to bottom right, #fff1eb, #ace0f9);
+  color: #333;
+  text-align: center;
+  padding: 40px;
+  margin: 0;
+}
+
+.container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #2a4365;
+}
+
+select, button {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #cbd5e0;
+  font-size: 16px;
+}
+
+select {
+  width: 70%;
+}
+
+button {
+  background: #2b6cb0;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #2c5282;
+}
+
+.weather-box {
+  margin-top: 20px;
+  font-size: 18px;
+  background: #edf2f7;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+}

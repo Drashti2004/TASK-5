@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App (No API)</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ Weather Forecast 🌤️</h1>
+
+    <select id="citySelect">
+      <option value="">-- Select a City --</option>
+      <option value="Delhi">Delhi</option>
+      <option value="Mumbai">Mumbai</option>
+      <option value="Chennai">Chennai</option>
+      <option value="Kolkata">Kolkata</option>
+      <option value="Bengaluru">Bengaluru</option>
+      <option value="Hyderabad">Hyderabad</option>
+      <option value="Jaipur">Jaipur</option>
+      <option value="Ahmedabad">Ahmedabad</option>
+      <option value="Pune">Pune</option>
+      <option value="Lucknow">Lucknow</option>
+      <option value="Bhopal">Bhopal</option>
+      <option value="Patna">Patna</option>
+    </select>
+
+    <button onclick="showWeather()">Show Weather</button>
+
+    <div id="weatherResult" class="weather-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
